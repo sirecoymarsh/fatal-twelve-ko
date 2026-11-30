@@ -1,10 +1,21 @@
-# Fatal Twelve 한국어 패치
+# 페이털 트웰브 (Fatal Twelve) 한국어 패치
+
+## 한국어 통합 패치 2.0.0
+
+**[Windows용 통합 패치 ZIP 바로 받기](https://github.com/sirecoymarsh/fatal-twelve-ko/releases/download/v2.0.0/FatalTwelve_KoreanPatch_2.0.0.zip)** · [릴리스 정보 및 SHA-256](https://github.com/sirecoymarsh/fatal-twelve-ko/releases/tag/v2.0.0)
+
+Steam 기본판(Build 11212151, Ren’Py 7.3.5)과 기존 패치 대상 구판(Ren’Py 6.99.14.3)을 지원합니다. 최종 검수 대사·선택지 18,184개 항목, 한국어 UI와 그래픽 90개, 오프닝·엔딩 영상 4편, 플로우 차트와 갤러리 편의 기능을 포함합니다. 설치기는 정품 게임 파일에서 한국어 그래픽과 영상을 차분으로 복원합니다.
+
+게임을 종료하고 ZIP 전체를 게임 폴더 밖에 푼 뒤 **설치.cmd**를 열어 `fatal.exe`가 있는 폴더를 선택하세요. 게임의 **환경 설정 → 시스템 → 언어**에서 한국어를 선택할 수 있습니다. **복원.cmd**는 설치 직전 상태로 되돌립니다. 구판에서 v1.0.0을 사용 중이라면 그대로 업그레이드할 수 있습니다.
+
+<details>
+<summary>이전 텍스트 패치 v1.0.0과 초기 프로젝트 기록</summary>
 
 Fatal Twelve 본편·DLC를 위한 비공식 한국어화 프로젝트입니다.
 
 번역은 **일본어 원문을 기준**으로 진행했으며, 공식 영어 번역문은 번역 입력으로 사용하지 않았습니다. 일본어·영어 언어 슬롯은 수정하지 않고 별도의 한국어 슬롯을 추가합니다.
 
-## 현재 릴리스
+## v1.0.0 배포 정보
 
 - 버전: `1.0.0`
 - 패치: `release/FatalTwelve_KoreanPatch_1.0.0.zip`
@@ -78,3 +89,5 @@ python .\work\final_qa\run_final_apply.py `
 ## 권리 고지
 
 Fatal Twelve와 원본 자산의 권리는 각 권리자에게 있습니다. 이 저장소는 원본 게임을 대체하지 않으며, 플레이하려면 정품 게임이 필요합니다. 별도 라이선스가 명시되지 않은 번역·도구·데이터의 이용 허가를 추정하지 마십시오.
+
+</details>
