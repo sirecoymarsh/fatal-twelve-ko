@@ -581,7 +581,7 @@ label f12_fc_play_movie_label:
     return
 
 
-# 특전 화면 위에 얹는 세 번째 탭
+# 특전 화면 위에 얹는 세 번째·네 번째 탭
 screen f12_fc_extra_tab():
     zorder 250
     frame:
@@ -590,6 +590,7 @@ screen f12_fc_extra_tab():
         ypos 60
         has hbox
         textbutton u"플로우 차트" action ShowMenu("f12_flowchart")
+        textbutton f12_vd_tab_label() action ShowMenu("f12_voice_drama")
 
 
 screen f12_flowchart():
@@ -642,6 +643,7 @@ screen f12_flowchart():
             textbutton _("ギャラリー") action ShowMenu("extra", "gallery")
             textbutton _("リプレイ") action ShowMenu("extra", "replay")
             textbutton u"플로우 차트" action F12FCSelected()
+            textbutton f12_vd_tab_label() action ShowMenu("f12_voice_drama")
     else:
         add "gui/headline_bg.png" pos (968, 0)
         text u"플로우 차트" xanchor 1.0 yanchor 0.5 pos (1166, 61) font "gui/fonts/NotoSerifCJKjp-Light.otf" size 32 color "#fff"
@@ -907,6 +909,7 @@ screen f12_flowchart_ingame():
             textbutton _("ギャラリー") action ShowMenu("extra", "gallery")
             textbutton _("リプレイ") action ShowMenu("extra", "replay")
             textbutton u"플로우 차트" action F12FCSelected()
+            textbutton f12_vd_tab_label() action ShowMenu("f12_voice_drama")
     else:
         add "gui/headline_bg.png" pos (968, 0)
         text u"플로우 차트" xanchor 1.0 yanchor 0.5 pos (1166, 61) font "gui/fonts/NotoSerifCJKjp-Light.otf" size 32 color "#fff"
@@ -1172,6 +1175,7 @@ screen f12_flowchart_replay():
             textbutton _("ギャラリー") action ShowMenu("extra", "gallery")
             textbutton _("リプレイ") action ShowMenu("extra", "replay")
             textbutton u"플로우 차트" action F12FCSelected()
+            textbutton f12_vd_tab_label() action ShowMenu("f12_voice_drama")
     else:
         add "gui/headline_bg.png" pos (968, 0)
         text u"플로우 차트" xanchor 1.0 yanchor 0.5 pos (1166, 61) font "gui/fonts/NotoSerifCJKjp-Light.otf" size 32 color "#fff"

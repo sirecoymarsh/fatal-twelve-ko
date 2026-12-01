@@ -4971,7 +4971,7 @@ translate korean sentei1_15f7d7be:
 
 
     voice get_voice_filename("dia")
-    parca "「90% 정답입니다. 하지만 어디까지나 9할이지요. 실제로 서로 죽이는 야만적인 방법은 쓰지 않습니다」"
+    parca "「90％ 정답입니다. 하지만 어디까지나 9할이지요. 실제로 서로 죽이는 야만적인 방법은 쓰지 않습니다」"
 
 
 translate korean sentei1_55d55c45:

@@ -5072,7 +5072,7 @@ translate korean f003_s1_end_10a29839:
 translate korean f003_s1_end_b7227a3d:
 
 
-    "게이코 씨는 20대나 30대로 보였고, 30대라고 해도 0.003% 이하의 비율이다."
+    "게이코 씨는 20대나 30대로 보였고, 30대라고 해도 0.003％ 이하의 비율이다."
 
 
 translate korean f003_s1_end_876b53d6:

@@ -1278,7 +1278,7 @@ translate korean f012_01GH_62295328:
 translate korean f012_01GH_e3d3195d:
 
 
-    "마오의 점수는 나보다 전반적으로 10% 이상은 높았다."
+    "마오의 점수는 나보다 전반적으로 10％ 이상은 높았다."
 
 
 translate korean f012_01GH_3e06a846:
