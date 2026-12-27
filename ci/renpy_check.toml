@@ -1,0 +1,84 @@
+# Fatal Twelve settings for renpy_check.py. To use the checker on another game, replace this file.
+
+[paths]
+game = "latest/game"
+language = "korean"
+api = "ci/renpy_api.txt"        # renpy.* names present in both 6.99.14.3 and 7.3.5
+
+[source]
+ids = "ci/engine_ids.txt"       # translation ids read from the game by both engines, not computed by our tools
+catalog = "catalog/*.catalog.jsonl"
+
+[release]
+shipped = [
+    "f12_bonus_access.rpy",
+    "f12_flowchart.rpy",
+    "f12_korean_bootstrap.rpy",
+    "f12_ui_date_localization.rpy",
+    "f12_voice_drama.rpy",
+]
+# One-time repairs for the developer's own profile. They change user settings: never ship them.
+local_only = [
+    "f12_audio_restore_once.rpy",
+    "f12_local_restore_skip_unseen_20261002.rpy",
+]
+
+# Agreed term = variants that have appeared by mistake.
+[glossary]
+"대전당" = ["대회랑"]
+"인과의 시각" = ["인과의 때"]
+"앨런" = ["알란", "아란"]
+"다이아나" = ["다이애나"]
+"오구마" = ["코구마"]
+"스콜피언" = ["스콜피온", "스코피온"]
+"시게쓰구" = ["시게츠구"]
+"린카" = []
+"미하루" = []
+"나오미" = []
+"마오" = []
+"오데트" = []
+"페데리코" = []
+"소냐" = []
+"게이코" = []
+
+[[forbid]]
+rule = "assert"
+pattern = '^[ \t]*assert\b'
+reason = "the game runs Python with -O, which removes assert and any call inside it"
+
+[[forbid]]
+rule = "encoding"
+pattern = 'utf[-_]8[-_]sig'
+reason = "the game's bundled Python has no utf-8-sig codec"
+
+[[forbid]]
+rule = "engine-version"
+pattern = '\brenpy\.version\b(?!\()'
+reason = "renpy.version is a function; use renpy.version_only"
+
+[[forbid]]
+rule = "flowchart-state"
+pattern = '''(?:ToggleField|SetField)\(\s*persistent\s*,\s*["']f12_fc_reveal["']|(?<!game\.)persistent\.f12_fc_reveal'''
+reason = "read with f12_fc_revealed() and write with f12_fc_set_revealed(), or cancelling leaves the chart open"
+
+[[follow]]
+rule = "movie-stop"
+when = '\b(?:call_in_new_context|movie_cutscene)\('
+then = 'music\.stop\(channel="movie", fadeout=0\)'
+within = 3
+reason = "stop the movie channel right after, or a skipped movie keeps playing over the menu"
+
+[[allow]]
+rule = "unknown-id"
+id = "f007_2_a622965b"
+reason = "harmless leftover; the real id f007_2_0b1fdfdf is in scenario_zz_choice_prompts.rpy"
+
+[[allow]]
+rule = "quote"
+id = "f004_b7cfb3d6"
+reason = "the original quotes a phrase inside narration; the Korean uses '…'"
+
+[[allow]]
+rule = "speaker"
+id = "f003_s1_end_b82dda82"
+reason = "the original forgot the speaker; the voice is Rinka's, so the Korean names her"
